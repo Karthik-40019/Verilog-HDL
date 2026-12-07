@@ -1,0 +1,14 @@
+Scanerio -1: 
+
+The specification:
+A digital system needs to count external events.
+
+The circuit has a clock, an active-low asynchronous reset, an event input, and a programmable terminal count.
+
+The requirements are:
+- The counter starts at zero when reset is asserted.
+- It increments by one whenever an event is detected.
+- When the counter reaches the programmed terminal count, it must generate a one-clock-cycle completion pulse.
+- After completion, the counter must return to zero and begin counting again.
+- The terminal count can be changed while the circuit is operating.
+- The completion output must remain low except for the cycle in which the terminal count is reached.
