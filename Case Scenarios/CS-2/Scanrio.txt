@@ -1,0 +1,10 @@
+You are designing a digital circuit that generates a periodic pulse to control another subsystem.
+The circuit receives a clock, an active-low asynchronous reset, and a programmable period value.
+
+The requirements are:
+  1.	After reset, the circuit starts counting clock cycles.
+  2.	When the programmed period is reached, the circuit generates a one-clock-cycle output pulse.
+  3.	The counter resets to zero after generating the pulse and starts counting again.
+  4.	The period can be changed while the circuit is operating.
+  5.	The output pulse must be exactly one clock cycle wide.
+  6.	The circuit must be synthesizable.
