@@ -1,0 +1,11 @@
+Specification
+Design a synchronous counter with these behaviors:
+  •	clk: rising-edge-triggered clock.
+  •	rst_n: active-low asynchronous reset.
+  •	enable: when high, the counter updates; when low, it holds its value.
+  •	direction: selects counting direction:
+      •	1 → count up
+      •	0 → count down
+  •	load: when high, load load_value into the counter.
+  •	load_value: 8-bit value to load.
+  •	count: 8-bit counter output.
