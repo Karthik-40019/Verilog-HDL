@@ -1,0 +1,15 @@
+Design an 8-bit SIPO shift register that receives serial data one bit at a time and provides the accumulated data as an 8-bit parallel output.
+
+Functional requirements
+  1.	clk: Positive-edge-triggered clock.
+  2.	rst_n: Active-low asynchronous reset.
+  3.	serial_in: Receives one bit of serial data.
+  4.	shift_en: Enables shifting when high.
+  5.	parallel_out[7:0]: Displays the stored 8-bit data.
+
+Expected behavior
+  •	When reset is asserted, clear all 8 bits to zero.
+  •	When shift_en = 1, shift the existing data left by one position.
+  •	Insert the new serial_in bit into the least significant bit (LSB).
+  •	When shift_en = 0, retain the previous data.
+  •	Output must continuously reflect the internal 8-bit register.
