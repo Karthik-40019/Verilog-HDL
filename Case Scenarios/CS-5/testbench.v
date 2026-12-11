@@ -1,4 +1,3 @@
-
 `timescale 1ns/100ps
 
 module sync_fifo_tb;
