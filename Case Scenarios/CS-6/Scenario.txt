@@ -1,0 +1,9 @@
+Design a water tank controller that automatically switches a water pump ON and OFF depending on the water level.
+
+Inputs
+  •	clk – Positive-edge-triggered clock.
+  •	rst_n – Active-low asynchronous reset.
+  •	low_level – Indicates water is below the low-level threshold.
+  •	high_level – Indicates water has reached the high-level threshold.
+Output
+  •	pump – Controls the water pump.
